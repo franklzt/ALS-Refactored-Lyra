@@ -1,16 +1,16 @@
 {
 	"FileVersion": 3,
-	"Version": 18,
-	"VersionName": "4.17",
+	"Version": 16,
+	"VersionName": "4.15",
 	"FriendlyName": "Advanced Locomotion System Refactored",
 	"Description": "Completely reworked and improved С++ version of Advanced Locomotion System V4.",
 	"Category": "Game Features",
 	"CreatedBy": "Sixze",
 	"CreatedByURL": "https://github.com/Sixze",
 	"DocsURL": "https://github.com/Sixze/ALS-Refactored",
-	"MarketplaceURL": "https://www.fab.com/listings/ef9651a4-fb55-4866-a2d9-1b38b028f9c7",
+	"MarketplaceURL": "https://www.unrealengine.com/marketplace/en-US/product/advanced-locomotion-system-v1",
 	"SupportURL": "https://github.com/Sixze/ALS-Refactored/discussions",
-	"EngineVersion": "5.6.0",
+	"EngineVersion": "5.4.0",
 	"EnabledByDefault": true,
 	"CanContainContent": true,
 	"IsBetaVersion": false,
@@ -59,17 +59,17 @@
 			"Enabled": true
 		},
 		{
-			"Name": "EngineCameras",
-			"Enabled": true
-		},
-		{
 			"Name": "EnhancedInput",
 			"Enabled": true
 		},
-        {
-            "Name": "GameplayAbilities",
-            "Enabled": true
-        },
+		{
+			"Name": "GameplayAbilities",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayCameras",
+			"Enabled": true
+		},
 		{
 			"Name": "GameplayTagsEditor",
 			"Enabled": true
@@ -92,10 +92,6 @@
 		},
 		{
 			"Name": "PropertyAccessNode",
-			"Enabled": true
-		},
-		{
-			"Name": "IKRig",
 			"Enabled": true
 		}
 	]
